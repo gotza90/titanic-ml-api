@@ -1,0 +1,142 @@
+
+* {
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+}
+
+body {
+    margin: 0;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    min-height: 100vh;
+    color: white;
+    transition: 0.3s;
+}
+
+body.light {
+    background: #f4f4f4;
+    color: #222;
+}
+
+.navbar {
+    background: #203a43;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.theme-btn {
+    background: none;
+    border: 1px solid white;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.card {
+    background: #1e1e1e;
+    width: 420px;
+    margin: 40px auto;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+}
+
+body.light .card {
+    background: white;
+}
+
+h1 {
+    text-align: center;
+}
+
+.subtitle {
+    text-align: center;
+    color: #aaa;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+label {
+    font-weight: 600;
+    margin-bottom: 5px;
+    display: block;
+}
+
+input, select {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+}
+
+.predict-btn {
+    width: 100%;
+    padding: 12px;
+    background: #2c5364;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.predict-btn:hover {
+    background: #244652;
+}
+
+.result {
+    margin-top: 20px;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.survived {
+    background: #1e7e34;
+}
+
+.not-survived {
+    background: #a71d2a;
+}
+
+footer {
+    text-align: center;
+    color: #aaa;
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+.explain-box {
+    margin-top: 15px;
+    background: rgba(255,255,255,0.08);
+    padding: 12px;
+    border-radius: 10px;
+    font-size: 14px;
+}
+
+.progress {
+    background: #333;
+    border-radius: 10px;
+    height: 22px;
+    overflow: hidden;
+    margin-top: 10px;
+}
+
+.progress-bar {
+    height: 100%;
+    background: linear-gradient(90deg, #28a745, #7CFC00);
+    text-align: center;
+    font-size: 12px;
+    line-height: 22px;
+    transition: width 0.5s ease;
+}
